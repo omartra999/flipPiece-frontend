@@ -2,6 +2,7 @@ import { defineQuery } from "next-sanity";
 import { draftMode } from "next/headers";
 import { client } from "@/lib/sanity.client";
 
+
 const query = defineQuery(
   `*[_type == "page" && slug.current == $slug][0]{title}`
 );
